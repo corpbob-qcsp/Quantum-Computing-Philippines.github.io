@@ -79,7 +79,7 @@ description: "Welcome to a global community of Quantum Computing!"
 {% if page.url == "/" %}
 
 <!-- Featured story: newest news post with "featured: true"; an optional "featured_until: YYYY-MM-DD" hides it after that day -->
-{% assign today = "now" | date: "%s" %}
+{% assign today = "now" | date: "%Y-%m-%d" | date: "%s" %}
 {% assign today_n = today | plus: 0 %}
 {% assign sorted_posts = site.news | sort: 'date' | reverse %}
 {% assign featured_post = nil %}
@@ -100,7 +100,8 @@ description: "Welcome to a global community of Quantum Computing!"
 <!-- Upcoming Events teaser -->
 {% assign upcoming_events = "" | split: "" %}
 {% for event in site.data.events %}
-  {% assign event_ts = event.date | date: "%s" %}
+  {% assign event_last_day = event.end_date | default: event.date %}
+  {% assign event_ts = event_last_day | date: "%s" %}
   {% if event_ts >= today %}
     {% assign upcoming_events = upcoming_events | push: event %}
   {% endif %}

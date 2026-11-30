@@ -86,11 +86,12 @@ permalink: "/events.html"
 QCSP hosts workshops, hackathons, and community gatherings throughout the year. Here's what's coming up, and what we've already been part of.
 
 <div class="event-list">
-{% assign today = "now" | date: "%s" %}
+{% assign today = "now" | date: "%Y-%m-%d" | date: "%s" %}
 {% assign upcoming = "" | split: "" %}
 {% assign past = "" | split: "" %}
 {% for event in site.data.events %}
-  {% assign event_ts = event.date | date: "%s" %}
+  {% assign event_last_day = event.end_date | default: event.date %}
+  {% assign event_ts = event_last_day | date: "%s" %}
   {% if event_ts >= today %}
     {% assign upcoming = upcoming | push: event %}
   {% else %}
