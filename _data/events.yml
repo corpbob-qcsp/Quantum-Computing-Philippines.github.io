@@ -334,6 +334,14 @@
   recap_url: "/news/2026-11-30-qredit-quantum-technology-for-educators/"
   role: "Co-organizer"
 
+- title: "Quantum Computing Workshop at the BOI Youth Can Make It Happen Academic Roadshow 2026"
+  date: 2026-12-07
+  time: "Roadshow 8:00 AM – 4:30 PM · QCSP workshop 1:00 PM – 4:00 PM"
+  venue: "Angeles University Foundation (AUF) Sports and Cultural Center, Angeles City, Pampanga"
+  description: "A half-day quantum computing workshop for students at the Board of Investments' 2nd Youth Can Make It Happen Academic Roadshow 2026, \"AIMing Higher: Bridging Education, Industry, and Opportunity,\" organized under the BOI's Academe-Industry Matching (AIM!) Program. Sessions cover careers in quantum computing, core concepts, algorithm complexity, quantum circuits, and a hands-on Qiskit programming lab."
+  learn_more_url: "/workshop-boi-ycmih-2026.html"
+  role: "Industry Partner"
+
 - title: "Quantum Computing Workshop for Science and Mathematics Educators"
   date: 2027-01-25
   time: "Postponed — now tentatively the last week of January 2027, exact date TBD"

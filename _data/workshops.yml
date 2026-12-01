@@ -25,6 +25,12 @@
   description: "A one-day Quantum Computing Workshop hosted at UP NISMED, giving science and mathematics educators a practical introduction to quantum computing and how to bring it into the K–12 classroom. Postponed from November 2026 and now tentatively scheduled for the last week of January 2027; exact date to be confirmed."
   url: "/workshop-nismed-2026.html"
 
+- title: "Quantum Computing Workshop at the 2nd Youth Can Make It Happen Academic Roadshow 2026"
+  date: 2026-12-07
+  venue: "Angeles University Foundation (AUF) Sports and Cultural Center, Angeles City, Pampanga"
+  description: "A half-day quantum computing workshop for students, hosted by QCSP as an AIM! industry partner at the Board of Investments' 2nd Youth Can Make It Happen Academic Roadshow. Topics run from careers, core concepts, and algorithm complexity to quantum circuits and a hands-on Qiskit programming lab."
+  url: "/workshop-boi-ycmih-2026.html"
+
 - title: "Webinar on Post-Quantum Cryptography and Migration Readiness"
   date: 2026-11-27
   venue: "Online"
