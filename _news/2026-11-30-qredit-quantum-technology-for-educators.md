@@ -17,6 +17,14 @@ The session was led by **Olga Mamlyga**, CEO and Co-Founder of **Quantum Scouts*
 |:--:|
 | *Olga Mamlyga presenting the Q-Ready Educators PH slides to participants on Zoom.* |
 
+## Watch the Webinar
+
+<div class="embed-responsive embed-responsive-16by9 mb-4">
+<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/lZ9gD4936XI" title="Quantum Technology for Educators: From Fundamental Concepts to Real-World Applications" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*The recording of the webinar on YouTube.*
+
 ## What the Session Covered
 
 The session was built around the four goals shown on its opening slide for the **Q-Ready Educators PH** program:
