@@ -331,6 +331,7 @@
   venue: "Online (Zoom; link to follow)"
   description: "A Q-ReDIT (Quantum Ready Development Instruction and Training) webinar with Olga Mamlyga, CEO and Co-Founder of Quantum Scouts, introducing educators to the fundamentals of quantum technology: how quantum computing differs from classical computing, its practical applications, current limitations, and future implications. Designed for educators with different levels of prior knowledge, it combines accessible explanations and real-world examples with practical guidance for teaching quantum concepts in secondary and higher education, including accessible ways to bring them into the classroom. It closes with a fireside chat and a practical assignment in which participants develop a short quantum learning activity adapted to their students. Co-organized by QCSP and the IEEE Computer Society Philippine Chapter."
   register_url: "https://luma.com/va3lnghy"
+  recap_url: "/news/2026-11-30-qredit-quantum-technology-for-educators/"
   role: "Co-organizer"
 
 - title: "Quantum Computing Workshop for Science and Mathematics Educators"
