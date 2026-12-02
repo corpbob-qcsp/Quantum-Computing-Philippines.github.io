@@ -92,7 +92,7 @@ Designed to balance technical understanding with strategic perspective, the work
 <img class="rounded-circle mr-3 speaker-avatar" src="{{site.baseurl}}/assets/images/board/dylan-lopez.jpg" alt="Dylan Josh Domingo Lopez">
 <div>
 <h4 class="font-weight-bold mb-1"><a href="{{site.baseurl}}/people/dylan-lopez.html">Dylan Josh Domingo Lopez</a></h4>
-<p class="text-muted speaker-role mb-2"><em>Director, Partnerships &amp; Collaboration, QCSP &middot; PhD Candidate, Chung Yuan Christian University</em></p>
+<p class="text-muted speaker-role mb-2"><em>Director, Policy and Diplomacy, QCSP &middot; PhD Candidate, Chung Yuan Christian University</em></p>
 <div class="speaker-session">2:55 PM &middot; Quantum Readiness in Finance: Needs Analysis</div>
 <p>Philippine quantum-computing educator and researcher who teaches at De La Salle University&ndash;Manila, focused on hybrid quantum applications, quantum machine learning, and uses of quantum computing in smart cities and energy systems.</p>
 </div>

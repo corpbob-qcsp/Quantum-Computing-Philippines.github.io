@@ -1,0 +1,10 @@
+- title: "Towards Stronger and More Agile Cryptosystems"
+  type: "White Paper"
+  date: 2026-11-28
+  subtitle: "Hybrid post-quantum TLS key-exchange adoption on Philippine internet-facing web endpoints: a passive measurement of 114 public and login endpoints"
+  authors: "Earl Robles and Bobby Corpus"
+  description: "A passive measurement of 114 endpoints belonging to 68 Philippine organizations found that 80% of public websites but only 58% of login portals negotiated hybrid post-quantum key exchange. Delivery through a managed edge platform was the strongest correlate. The paper closes with recommendations for organizations, regulators, and boards."
+  cover: "/assets/images/whitepaper-agile-cryptosystems-2026/cover.jpg"
+  url: "/whitepaper-agile-cryptosystems-2026.html"
+  pdf: "/assets/papers/QCSP-Whitepaper-Towards-Stronger-and-More-Agile-Cryptosystems-2026-public.pdf"
+  pages: 15

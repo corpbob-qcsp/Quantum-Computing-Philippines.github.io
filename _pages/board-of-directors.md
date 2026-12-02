@@ -40,7 +40,7 @@ QCSP is led by a Board of Directors whose backgrounds span engineering, research
 <img class="rounded-circle mr-3" src="{{site.baseurl}}/assets/images/board/dylan-lopez.jpg" alt="Dylan Josh Domingo Lopez" width="110" height="110">
 <div>
 <h4 class="font-weight-bold mb-1"><a href="{{site.baseurl}}/people/dylan-lopez.html">Dylan Josh Domingo Lopez</a></h4>
-<p class="text-muted mb-2"><em>Director for Partnerships &amp; Collaborations, QCSP &middot; Director of Education &amp; Collaboration, OneQuantum Philippines</em></p>
+<p class="text-muted mb-2"><em>Director for Policy and Diplomacy, QCSP &middot; Director of Education &amp; Collaboration, OneQuantum Philippines</em></p>
 <p>Dylan Josh Domingo Lopez is a computer engineer, AI researcher, and quantum computing educator currently completing his Ph.D. in Electrical Engineering at Chung Yuan Christian University in Taiwan. He is a Lecturer at De La Salle University's Department of Computer Technology and serves as Director of Education and Collaboration at OneQuantum Philippines and Director for Partnerships and Collaborations at the Quantum Computing Society of the Philippines.</p>
 </div>
 </div>

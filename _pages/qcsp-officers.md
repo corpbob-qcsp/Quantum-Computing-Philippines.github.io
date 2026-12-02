@@ -140,7 +140,7 @@ QCSP's officers lead the organization day-to-day, coordinating program developme
     <div class="node">
       <img class="avatar" src="{{site.baseurl}}/assets/images/board/dylan-lopez.jpg" alt="Dylan Josh Lopez">
       <div class="node-name"><a href="{{site.baseurl}}/people/dylan-lopez.html">Dylan Josh Lopez</a></div>
-      <div class="node-title">Director, Partnerships and Collaboration</div>
+      <div class="node-title">Director, Policy and Diplomacy</div>
       <div class="badge-board">Board Member</div>
     </div>
   </div>

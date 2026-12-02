@@ -66,7 +66,7 @@ The workshop is designed for students with no background in quantum computing. I
 <img class="rounded-circle mr-3 speaker-avatar" src="{{site.baseurl}}/assets/images/board/dylan-lopez.jpg" alt="Dylan Josh Domingo Lopez">
 <div>
 <h4 class="font-weight-bold mb-1"><a href="{{site.baseurl}}/people/dylan-lopez.html">Dylan Josh Domingo Lopez</a></h4>
-<p class="text-muted speaker-role mb-2"><em>Director for Partnerships &amp; Collaborations, QCSP &middot; PhD Candidate, Chung Yuan Christian University</em></p>
+<p class="text-muted speaker-role mb-2"><em>Director for Policy and Diplomacy, QCSP &middot; PhD Candidate, Chung Yuan Christian University</em></p>
 <div class="speaker-session">1:00 PM &middot; Careers in Quantum Computing</div>
 <p>A Philippine quantum-computing educator and researcher who teaches at De La Salle University&ndash;Manila, focused on hybrid quantum applications, quantum machine learning, and uses of quantum computing in smart cities and energy systems.</p>
 </div>
@@ -83,12 +83,12 @@ The workshop is designed for students with no background in quantum computing. I
 </div>
 
 <div class="col-md-6 mb-5 d-flex">
-<img class="rounded-circle mr-3 speaker-avatar" src="{{site.baseurl}}/assets/images/board/bobby-corpus.jpg" alt="Bobby Corpus">
+<img class="rounded-circle mr-3 speaker-avatar" src="{{site.baseurl}}/assets/images/qcsp-directors/jeffrey-aborot.jpg" alt="Jeffrey Aborot">
 <div>
-<h4 class="font-weight-bold mb-1"><a href="{{site.baseurl}}/people/bobby-corpus.html">Bobby Corpus</a></h4>
-<p class="text-muted speaker-role mb-2"><em>President, QCSP &middot; Board Member, DOST-PCIEERD Quantum Technology Board</em></p>
+<h4 class="font-weight-bold mb-1"><a href="{{site.baseurl}}/people/jeffrey-aborot.html">Jeffrey Aborot</a></h4>
+<p class="text-muted speaker-role mb-2"><em>Supervising Science Research Specialist, DOST-ASTI &middot; Director, Innovation, QCSP</em></p>
 <div class="speaker-session">2:00 PM &middot; Complexity of Algorithms</div>
-<p>Vice Chair of the Bureau of Philippine Standards (BPS) Technical Committee on Information Technology, Subcommittee on Artificial Intelligence and Quantum Technologies, and a member of the OECD Global Forum on Technology expert focus group on quantum technologies. A former Senior Lecturer at UP Baguio, where he taught quantum computing.</p>
+<p>Project lead for the Quantum Circuit Simulation Project at the DOST Advanced Science and Technology Institute (DOST-ASTI), which gives Filipino researchers access to quantum circuit simulation software on the Computing and Archiving Research Environment (COARE) high-performance computing facility so they can design and analyze quantum algorithms.</p>
 </div>
 </div>
 
@@ -123,7 +123,7 @@ The workshop is designed for students with no background in quantum computing. I
 <tr style="vertical-align:top"><td>1:00 PM</td><td>&nbsp;&nbsp;&nbsp;<b>Careers in Quantum Computing</b><br/>&nbsp;&nbsp;&nbsp;What kinds of jobs exist in quantum computing, and how can you get started? This talk explores career paths in hardware, software, research, and education, with examples of what people in these roles actually do. Whether you are a student choosing a field or a professional considering a career shift, you will learn how skills in physics, engineering, mathematics, and computer science translate into quantum work, and what you can do now to build relevant experience.<br/>&nbsp;&nbsp;&nbsp;<i>Dylan Josh Domingo Lopez, QCSP</i></td></tr>
 <tr style="vertical-align:top"><td>1:30 PM</td><td>&nbsp;&nbsp;&nbsp;<b>Introduction to Quantum Computing</b><br/>&nbsp;&nbsp;&nbsp;<i>Superposition, entanglement, tunneling, interference, and measurement.</i> An introduction to the fundamental principles that make quantum computing different from classical computing. Participants learn about superposition (a quantum system existing in multiple states simultaneously), entanglement (correlations between quantum systems that have no classical counterpart), quantum tunneling (the ability of quantum particles to pass through energy barriers), interference (how quantum amplitudes combine to amplify correct answers and suppress incorrect ones), and measurement (how quantum information is converted into classical results).<br/>&nbsp;&nbsp;&nbsp;<i>Kalie Jardinico, University of the Philippines Baguio</i></td></tr>
 <tr><td>1:55 PM</td><td>&nbsp;&nbsp;&nbsp;Question and Answer</td></tr>
-<tr style="vertical-align:top"><td>2:00 PM</td><td>&nbsp;&nbsp;&nbsp;<b>Complexity of Algorithms</b><br/>&nbsp;&nbsp;&nbsp;An overview of computational complexity and why quantum computing matters. The session compares classical and quantum approaches to solving problems, discusses polynomial versus exponential scaling, and examines how certain quantum algorithms can provide significant speedups over their classical counterparts. It also covers which types of problems are believed to benefit most from quantum computing.<br/>&nbsp;&nbsp;&nbsp;<i>Bobby Corpus, QCSP</i></td></tr>
+<tr style="vertical-align:top"><td>2:00 PM</td><td>&nbsp;&nbsp;&nbsp;<b>Complexity of Algorithms</b><br/>&nbsp;&nbsp;&nbsp;An overview of computational complexity and why quantum computing matters. The session compares classical and quantum approaches to solving problems, discusses polynomial versus exponential scaling, and examines how certain quantum algorithms can provide significant speedups over their classical counterparts. It also covers which types of problems are believed to benefit most from quantum computing.<br/>&nbsp;&nbsp;&nbsp;<i>Jeffrey Aborot, DOST-ASTI</i></td></tr>
 <tr><td>2:25 PM</td><td>&nbsp;&nbsp;&nbsp;Question and Answer</td></tr>
 <tr style="vertical-align:top"><td>2:30 PM</td><td>&nbsp;&nbsp;&nbsp;<b>Quantum Circuits and Algorithms</b><br/>&nbsp;&nbsp;&nbsp;An introduction to the quantum circuit model, the dominant framework for programming quantum computers. Participants learn how quantum information is manipulated using quantum gates, how circuits are constructed, and how common algorithms such as Deutsch-Jozsa and Bernstein-Vazirani work.<br/>&nbsp;&nbsp;&nbsp;<i>Ian Agulo, University of the Philippines Baguio</i></td></tr>
 <tr><td>3:00 PM</td><td>&nbsp;&nbsp;&nbsp;Question and Answer</td></tr>
