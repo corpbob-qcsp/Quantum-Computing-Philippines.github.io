@@ -7,7 +7,7 @@ permalink: "/workshop-tpss-2027.html"
 <blockquote>
 <table>
 <tr><td><strong>January &ndash; April 2027</strong> &middot; 16 live sessions on Sundays, two hours each</td></tr>
-<tr><td>Online via Google Meet &middot; taught in English &middot; recordings provided to enrolled students</td></tr>
+<tr><td>Online via Zoom &middot; taught in English &middot; recordings provided to enrolled students</td></tr>
 <tr><td>Examination: <strong>Friday, 7 May 2027</strong>, held at Partnership Schools</td></tr>
 <tr><td>Organized by <strong>Quantum Wings</strong> (QW Hub) &middot; Partner organization: Quantum Computing Society of the Philippines (QCSP)</td></tr>
 </table>
@@ -92,9 +92,9 @@ Examination scripts, personal data, and individual results are used only for mar
 
 ### Registration and Fees
 
-Registration runs from **23 November to 31 December 2026**. Fees are set and collected by Quantum Wings for the whole programme, which covers all live sessions, recordings, lecture notes, the examination, and certification. Fees for participants from QCSP's network are **nominal or waived**, and financial aid is available.
+Registration runs from **23 November to 31 December 2026**. For participants in the Philippines, TPSS has a **nominal fee of ₱500**. A **scholarship is available for eligible applicants**. The programme covers all live sessions, recordings, lecture notes, the examination, and certification.
 
-To register or ask about fees, contact Quantum Wings at [quantumwingsmy@gmail.com](mailto:quantumwingsmy@gmail.com) or visit [quantum-wings.vercel.app](https://quantum-wings.vercel.app/). A registration link specific to Philippine participants will be posted here once available.
+**[Register here](https://forms.gle/PRdCpdWJPPnNF4at9)** (registration form for participants in the Philippines). For questions, contact Quantum Wings at [quantumwingsmy@gmail.com](mailto:quantumwingsmy@gmail.com) or visit [quantum-wings.vercel.app](https://quantum-wings.vercel.app/).
 
 **For schools:** a Partnership School appoints one teacher-in-charge, shares the school's registration link with students and parents, hosts and invigilates the examination on 7 May 2027, and hands out the certificates. Quantum Wings delivers the sessions, sends the sealed exam papers, marks the scripts, and issues the certificates. Schools in the Philippines that would like to take part can write to Quantum Wings at the address above.
 
