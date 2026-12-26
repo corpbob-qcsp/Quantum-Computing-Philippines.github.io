@@ -2,6 +2,12 @@
 title: "Theoretical Physics Spring School (TPSS) 2027"
 subtitle: "Online — Sundays, January to April 2027 · Organized by Quantum Wings, with QCSP as a partner organization"
 permalink: "/workshop-tpss-2027.html"
+# Shown at the top of the page and in link previews (Messenger, Facebook)
+image:
+  path: "/assets/images/workshop-tpss-2027/social-card.jpg"
+  width: 1200
+  height: 630
+description: "A four-month online course in theoretical physics, with 16 live Sunday sessions from January to April 2027. Register by 31 December 2026."
 ---
 
 <blockquote>

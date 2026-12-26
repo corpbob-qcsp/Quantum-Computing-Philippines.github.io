@@ -9,8 +9,9 @@ layout: default
     <div class="col-md-8">
 
 
-             {% if page.image %} 
-                <img class="card-img-top mb-2 border" src="{% if page.image contains "://" %}{{ page.image }}{% else %}{{ page.image | absolute_url }}{% endif %}" alt="{{ page.title }}"> 
+             {% assign top_image = page.image.path | default: page.image %}
+             {% if top_image %} 
+                <img class="card-img-top mb-2 border" src="{% if top_image contains "://" %}{{ top_image }}{% else %}{{ top_image | absolute_url }}{% endif %}" alt="{{ page.title }}"> 
             {% endif %}
 
             <div class="card-body">
