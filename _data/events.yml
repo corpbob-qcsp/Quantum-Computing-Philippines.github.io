@@ -340,6 +340,7 @@
   venue: "Angeles University Foundation (AUF) Sports and Cultural Center, Angeles City, Pampanga"
   description: "A half-day quantum computing workshop for students at the Board of Investments' 2nd Youth Can Make It Happen Academic Roadshow 2026, \"AIMing Higher: Bridging Education, Industry, and Opportunity,\" organized under the BOI's Academe-Industry Matching (AIM!) Program. Sessions cover careers in quantum computing, core concepts, algorithm complexity, quantum circuits, and a hands-on Qiskit programming lab."
   learn_more_url: "/workshop-boi-ycmih-2026.html"
+  recap_url: "/news/2026-12-07-qcsp-boi-youth-can-make-it-happen/"
   role: "Industry Partner"
 
 - title: "Quantum Computing Workshop for Science and Mathematics Educators"

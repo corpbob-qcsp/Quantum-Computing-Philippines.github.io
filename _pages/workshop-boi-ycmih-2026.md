@@ -13,6 +13,8 @@ permalink: "/workshop-boi-ycmih-2026.html"
 </table>
 </blockquote>
 
+**This workshop has taken place.** [Read the news article, with photos]({{site.baseurl}}/news/2026-12-07-qcsp-boi-youth-can-make-it-happen/).
+
 The **2nd Youth Can Make It Happen (YCMIH) Academic Roadshow 2026**, themed **"AIMing Higher: Bridging Education, Industry, and Opportunity,"** brings together senior high school and college students, schools, government agencies, industry associations, and private-sector partners. Its aim is to connect education, skills development, and emerging employment opportunities. Focus sectors include IT and business process management, artificial intelligence, animation, game development, semiconductors and electronics, and high-technology agriculture.
 
 The **Quantum Computing Society of the Philippines (QCSP)** takes part as an AIM! industry partner. In the afternoon of the roadshow, QCSP runs a half-day **Quantum Computing Workshop** where students learn what quantum computing is, how it works, what careers it offers, and how to write their first quantum program.
