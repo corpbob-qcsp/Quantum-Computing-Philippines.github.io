@@ -45,3 +45,8 @@ jabez:
   email:          fakemail@gmail.com
   twitter:        https://www.linkedin.com/in/jabezayson/
 
+ian:
+  name:           Ian Agulo
+  site:           https://www.qcsp.ph/people/ian-agulo.html
+  avatar:         /assets/images/qcsp-directors/ian-agulo.jpg
+  bio:            "Ian Jasper A. Agulo is a Professor of Physics at the University of the Philippines Baguio and Head of its Machine Intelligence and Neural Dynamics Laboratory (MIND Lab). He holds a Ph.D. in Physics from Chalmers University of Technology, Sweden. His research applies machine learning and AI to materials science, weather prediction, smart cities, and cybersecurity."
