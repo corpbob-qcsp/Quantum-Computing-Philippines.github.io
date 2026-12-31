@@ -3,7 +3,7 @@ layout: post
 title:  "Dev8 COMPILE 2026 Brings Tech Community Together in Tacloban"
 date:   2026-10-03 00:00:00 +0800
 author: qcsp
-image: assets/images/dev8_compile_2026.jpg
+image: assets/images/dev8_compile_2026_talk.jpg
 categories: News
 comments: false
 ---
