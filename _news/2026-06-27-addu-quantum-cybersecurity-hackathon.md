@@ -15,7 +15,7 @@ The event formed part of the nationwide **Quantum Computing and Cybersecurity Le
 |:--:|
 | *Participants, speakers, and organizers of the Quantum Computing and Cybersecurity Hackathon 2026 at Ateneo de Davao University.* |
 
-The program opened with welcome remarks from **Fr. Karel S. San Juan, SJ**, President of Ateneo de Davao University, followed by **Philip Cassanova**, President of the ISC2 Philippines Chapter, and **Mr. Bobby O. Corpus Jr.**, President of QCSP. The speakers emphasized the importance of strengthening cybersecurity capabilities and building awareness of quantum technologies as they become increasingly relevant to industry, government, and academia.
+The program opened with welcome remarks from **Fr. Karel S. San Juan, SJ**, President of Ateneo de Davao University, followed by **Philip Casanova**, President of the ISC2 Philippines Chapter, and **Mr. Bobby O. Corpus Jr.**, President of QCSP. The speakers emphasized the importance of strengthening cybersecurity capabilities and building awareness of quantum technologies as they become increasingly relevant to industry, government, and academia.
 
 The technical program began with Mr. Bobby O. Corpus Jr., President of QCSP, who delivered an introductory lecture on quantum computing. Participants were introduced to the foundational concepts of quantum information science, including qubits, superposition, entanglement, and the potential applications of quantum technologies across various sectors. The session provided attendees with a broad overview of the field and highlighted how quantum computing is expected to impact science, industry, cybersecurity, and national development in the coming decades.
 

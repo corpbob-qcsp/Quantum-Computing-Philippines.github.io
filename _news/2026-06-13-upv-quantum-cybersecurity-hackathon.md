@@ -17,9 +17,9 @@ The event formed part of the nationwide **Quantum Computing and Cybersecurity Le
 
 The program opened with welcome remarks from **Dr. Francis Dimzon**, Director of the Division of Continuing Education (DIC), followed by **Atty. Jocelle Batapa-Sigue**, Convenor of the Philippine ICT Network, Inc., who highlighted the importance of preparing communities and institutions for the technological transformations brought about by quantum computing and artificial intelligence.
 
-Additional remarks were delivered by **Philip Cassanova**, President of the ISC2 Philippines Chapter, and **Mr. Bobby O. Corpus Jr.**, President of QCSP, both of whom emphasized the importance of building a strong pipeline of talent capable of addressing future challenges in cybersecurity and emerging technologies.
+Additional remarks were delivered by **Philip Casanova**, President of the ISC2 Philippines Chapter, and **Mr. Bobby O. Corpus Jr.**, President of QCSP, both of whom emphasized the importance of building a strong pipeline of talent capable of addressing future challenges in cybersecurity and emerging technologies.
 
-The technical sessions began with **Berns Buenoabra**, Vice President of QCSP, who delivered an introductory lecture on quantum computing. His presentation introduced participants to the fundamental principles of quantum information processing, including qubits, superposition, entanglement, and the potential applications of quantum technologies across various industries.
+The technical sessions began with **Berns Buenaobra**, Vice President of QCSP, who delivered an introductory lecture on quantum computing. His presentation introduced participants to the fundamental principles of quantum information processing, including qubits, superposition, entanglement, and the potential applications of quantum technologies across various industries.
 
 Participants then heard from **Paul Robert Griffin**, faculty member of **Singapore Management University**, who discussed the growing intersection between quantum computing and cybersecurity in the financial sector. His presentation explored how advances in quantum technologies may impact financial institutions and highlighted the importance of preparing for future quantum-related risks and opportunities.
 
