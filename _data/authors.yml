@@ -50,3 +50,9 @@ ian:
   site:           https://www.qcsp.ph/people/ian-agulo.html
   avatar:         /assets/images/qcsp-directors/ian-agulo.jpg
   bio:            "Ian Jasper A. Agulo is a Professor of Physics at the University of the Philippines Baguio and Head of its Machine Intelligence and Neural Dynamics Laboratory (MIND Lab). He holds a Ph.D. in Physics from Chalmers University of Technology, Sweden. His research applies machine learning and AI to materials science, weather prediction, smart cities, and cybersecurity."
+
+rj:
+  name:           RJ Abellana
+  site:           https://www.qcsp.ph/people/rj-abellana.html
+  avatar:         /assets/images/rj_abellana.jpg
+  bio:            "Ricarte Jose Abellana IV, CSSP, CRTA, is a cybersecurity professional working across offensive security, governance, risk and compliance, cyber threat intelligence, and integrated security. He advocates preparing early for post-quantum security challenges. <a href='/people/rj-abellana.html'>Read his profile</a>."
