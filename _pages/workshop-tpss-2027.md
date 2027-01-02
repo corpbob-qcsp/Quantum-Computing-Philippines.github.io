@@ -7,7 +7,7 @@ image:
   path: "/assets/images/workshop-tpss-2027/social-card.jpg"
   width: 1200
   height: 630
-description: "A four-month online course in theoretical physics, with 16 live Sunday sessions from January to April 2027. Register by 31 December 2026."
+description: "A four-month online course in theoretical physics, with 16 live Sunday sessions from January to April 2027. Register by 3 January 2027."
 ---
 
 <blockquote>
@@ -87,7 +87,7 @@ Examination scripts, personal data, and individual results are used only for mar
 
 | Date | Activity |
 |:--|:--|
-| 23 November &ndash; 31 December 2026 | Student registration |
+| 23 November 2026 &ndash; 3 January 2027 | Student registration |
 | 3 January 2027 | First session |
 | January &ndash; April 2027 | Theoretical Physics Spring School (16 Sunday sessions) |
 | 26 April 2027 | Examination papers sent to Partnership Schools |
@@ -98,7 +98,7 @@ Examination scripts, personal data, and individual results are used only for mar
 
 ### Registration and Fees
 
-Registration runs from **23 November to 31 December 2026**. For participants in the Philippines, TPSS has a **nominal fee of ₱500**. A **scholarship is available for eligible applicants**. The programme covers all live sessions, recordings, lecture notes, the examination, and certification.
+Registration runs from **23 November 2026 to 3 January 2027**. For participants in the Philippines, TPSS has a **nominal fee of ₱500**. A **scholarship is available for eligible applicants**. The programme covers all live sessions, recordings, lecture notes, the examination, and certification.
 
 **[Register here](https://forms.gle/PRdCpdWJPPnNF4at9)** (registration form for participants in the Philippines). For questions, contact Quantum Wings at [quantumwingsmy@gmail.com](mailto:quantumwingsmy@gmail.com) or visit [quantum-wings.vercel.app](https://quantum-wings.vercel.app/).
 
